@@ -1,0 +1,6 @@
+{
+  "name": "Mental Relief - Psychotherapy & Somatic Wellness",
+  "description": "Compassionate mental health platform featuring clinical assessments, 24/7 AI therapist consultation, personalized daily routines, recovery tracking, and secure synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
